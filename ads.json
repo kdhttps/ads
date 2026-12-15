@@ -21,7 +21,8 @@
             "co.coin": {},
             "co.iterate": {},
             "co.test": {},
-            "org.gluu.agama.passkey.add": {}
+            "org.gluu.agama.passkey.add": {},
+            "co.base": {}
         },
         "name": "agama-simple-password"
     }
