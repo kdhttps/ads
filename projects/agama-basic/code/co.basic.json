@@ -1,36 +1,100 @@
 {
-  "nodes": [
-    {
-      "id": "startNode-ec1fd36e-ecd3-46c1-b05e-888a63e2f4ed",
-      "type": "startNode",
-      "sourcePosition": "right",
-      "position": {
-        "x": 30,
-        "y": 30
-      },
-      "deletable": false,
-      "data": {
-        "id": "startNode-ec1fd36e-ecd3-46c1-b05e-888a63e2f4ed",
-        "type": "startNode",
-        "position": {
-          "x": 30,
-          "y": 40
-        },
-        "agamaData": {
-          "isTopLevelFlow": true,
-          "basepath": "",
-          "configParams": "{}",
-          "nodeIcon": "material-symbols:line-start-square",
-          "timeout": "",
-          "inputs": "",
-          "configs": "",
-          "flowname": "co.basic",
-          "displayName": "basic",
-          "creationDate": "29/12/2026",
-          "hasComment": true,
-          "comment": ""
-        }
-      }
-    }
-  ]
+	"nodes": [
+		{
+			"id": "startNode-ec1fd36e-ecd3-46c1-b05e-888a63e2f4ed",
+			"type": "startNode",
+			"sourcePosition": "right",
+			"position": {
+				"x": 30,
+				"y": 30
+			},
+			"deletable": false,
+			"data": {
+				"id": "startNode-ec1fd36e-ecd3-46c1-b05e-888a63e2f4ed",
+				"type": "startNode",
+				"position": {
+					"x": 30,
+					"y": 40
+				},
+				"agamaData": {
+					"isTopLevelFlow": true,
+					"basepath": "",
+					"configParams": "{}",
+					"nodeIcon": "material-symbols:line-start-square",
+					"timeout": "",
+					"inputs": "",
+					"configs": "",
+					"flowname": "co.basic",
+					"displayName": "basic",
+					"creationDate": "29/12/2026",
+					"hasComment": true,
+					"comment": ""
+				}
+			},
+			"measured": {
+				"width": 170,
+				"height": 124
+			}
+		},
+		{
+			"id": "logNode-3359457e-3f26-4ea8-80f0-227049381955",
+			"type": "logNode",
+			"position": {
+				"x": 365,
+				"y": 138
+			},
+			"data": {
+				"id": "logNode-3359457e-3f26-4ea8-80f0-227049381955",
+				"type": "logNode",
+				"position": {
+					"x": 280,
+					"y": 30
+				},
+				"previousNodeId": "startNode-ec1fd36e-ecd3-46c1-b05e-888a63e2f4ed",
+				"agamaData": {
+					"logMessage": "\"log\"",
+					"logLevel": "info",
+					"nodeIcon": "octicon:log-16",
+					"nodeColor": "",
+					"titleColor": "",
+					"descColor": "",
+					"displayName": "log",
+					"hasComment": true,
+					"comment": ""
+				}
+			},
+			"measured": {
+				"width": 170,
+				"height": 124
+			},
+			"selected": true,
+			"dragging": false
+		}
+	],
+	"edges": [
+		{
+			"id": "startNode-ec1fd36e-ecd3-46c1-b05e-888a63e2f4ed-logNode-3359457e-3f26-4ea8-80f0-227049381955",
+			"type": "default",
+			"source": "startNode-ec1fd36e-ecd3-46c1-b05e-888a63e2f4ed",
+			"target": "logNode-3359457e-3f26-4ea8-80f0-227049381955",
+			"labelBgPadding": [
+				8,
+				4
+			],
+			"labelBgBorderRadius": 4,
+			"label": "",
+			"labelBgStyle": {
+				"fill": "#009688",
+				"color": "#ffffff",
+				"fillOpacity": 0.7
+			},
+			"labelShowBg": true,
+			"sourceHandle": "source_startNode-ec1fd36e-ecd3-46c1-b05e-888a63e2f4ed"
+		}
+	],
+	"viewport": {
+		"x": 0,
+		"y": 0,
+		"zoom": 1
+	}
 }
