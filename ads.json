@@ -24,5 +24,22 @@
             "co.base": {}
         },
         "name": "agama-simple-password"
+    },
+    "agama-basic": {
+        "projectName": "agama-basic",
+        "description": "agama basic",
+        "type": "community",
+        "author": "kdhttps",
+        "version": "0.0.1",
+        "authorWebsite": "https://github.com/kdhttps/ads",
+        "githubUri": "https://github.com/kdhttps/ads",
+        "license": "Apache 2",
+        "lastUpdated": "1798537774050",
+        "tags": [
+            "openid-connect",
+            "jans"
+        ],
+        "noDirectLaunch": [],
+        "configs": {}
     }
 }
