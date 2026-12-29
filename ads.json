@@ -40,8 +40,6 @@
             "jans"
         ],
         "noDirectLaunch": [],
-        "configs": {
-            "co.basic": {}
-        }
+        "configs": {}
     }
 }
