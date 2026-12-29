@@ -1,0 +1,36 @@
+{
+  "nodes": [
+    {
+      "id": "startNode-ec1fd36e-ecd3-46c1-b05e-888a63e2f4ed",
+      "type": "startNode",
+      "sourcePosition": "right",
+      "position": {
+        "x": 30,
+        "y": 30
+      },
+      "deletable": false,
+      "data": {
+        "id": "startNode-ec1fd36e-ecd3-46c1-b05e-888a63e2f4ed",
+        "type": "startNode",
+        "position": {
+          "x": 30,
+          "y": 40
+        },
+        "agamaData": {
+          "isTopLevelFlow": true,
+          "basepath": "",
+          "configParams": "{}",
+          "nodeIcon": "material-symbols:line-start-square",
+          "timeout": "",
+          "inputs": "",
+          "configs": "",
+          "flowname": "co.basic",
+          "displayName": "basic",
+          "creationDate": "29/12/2026",
+          "hasComment": true,
+          "comment": ""
+        }
+      }
+    }
+  ]
+}
