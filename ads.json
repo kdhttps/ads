@@ -41,7 +41,6 @@
         ],
         "noDirectLaunch": [],
         "configs": {
-            "co.basci": {},
             "co.basic": {}
         }
     }
