@@ -1,0 +1,36 @@
+{
+  "nodes": [
+    {
+      "id": "startNode-c26096b4-5b6d-43cf-b097-d40ca2e540de",
+      "type": "startNode",
+      "sourcePosition": "right",
+      "position": {
+        "x": 30,
+        "y": 30
+      },
+      "deletable": false,
+      "data": {
+        "id": "startNode-c26096b4-5b6d-43cf-b097-d40ca2e540de",
+        "type": "startNode",
+        "position": {
+          "x": 30,
+          "y": 40
+        },
+        "agamaData": {
+          "isTopLevelFlow": true,
+          "basepath": "",
+          "configParams": "{}",
+          "nodeIcon": "material-symbols:line-start-square",
+          "timeout": "",
+          "inputs": "",
+          "configs": "",
+          "flowname": "co.basci",
+          "displayName": "basic",
+          "creationDate": "29/12/2026",
+          "hasComment": true,
+          "comment": ""
+        }
+      }
+    }
+  ]
+}
