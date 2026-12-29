@@ -42,6 +42,7 @@
         "noDirectLaunch": [],
         "configs": {
             "co.basic": {}
-        }
+        },
+        "publishedRepository": "kdhttps/ads-dev"
     }
 }
